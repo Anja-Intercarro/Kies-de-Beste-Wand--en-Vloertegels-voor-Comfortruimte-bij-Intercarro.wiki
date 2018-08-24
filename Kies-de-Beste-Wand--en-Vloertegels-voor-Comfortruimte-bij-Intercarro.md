@@ -1,0 +1,1 @@
+Met intercarro u de beste collectie van **[Wand- en Vloertegels](https://www.intercarro.be/design-tegels/interior-design/tegels-voor-comfortruimte/)** voor de comfortruimte. Krijg de deskundigen advies van ontwerpers om u te begeleiden door het ontwerp van uw comfortruimte. Bezoek onze tegels toonzalen om meer informatie te krijgen over **wand- en vloertegels**.
